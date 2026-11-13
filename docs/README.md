@@ -55,3 +55,4 @@ square.perimeter(5)
 ## История изменения проекта
 - f380bb5: add new file - добавлен новый файл rectangle.py
 - e3a9850: fix error - исправлена ошибка в вычислении площади прямоугольника в rectangle.py
+- dd62a9a: Add unit tests for circle and square - добавлены unit-тесты
