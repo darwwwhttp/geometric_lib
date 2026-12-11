@@ -1,7 +1,7 @@
 
 def area(a):
     '''Принимает число a, возвращает площадь четырехугольника со стороной a'''
-    return a + a
+    return a * a
 
 
 def perimeter(a):
